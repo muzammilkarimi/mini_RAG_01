@@ -263,6 +263,6 @@ The chatbot interface demonstrates:
 ```
 ## 🌐 Live Demo
 
-👉 [Indecimal Mini RAG App](https://build-a-mini-rag-6v2ovw7hmqkmkh9ennfstq.streamlit.app/)
+👉 [Visit](https://minirag01-sfkpmbeusijvsjcvoebkig.streamlit.app/)
 
 ```
