@@ -260,9 +260,7 @@ The chatbot interface demonstrates:
 
 ```
 
-```
 ## 🌐 Live Demo
 
-👉 [Visit](https://minirag01-sfkpmbeusijvsjcvoebkig.streamlit.app/)
+👉 [Visit the Live App](https://minirag01-sfkpmbeusijvsjcvoebkig.streamlit.app/)
 
-```
